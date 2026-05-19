@@ -1,0 +1,89 @@
+.payment-page{
+    width: 90%;
+    margin: 50px auto;
+}
+
+.payment-page h1{
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.payment-container{
+    display: flex;
+    gap: 40px;
+    background: #f5f5f5;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.payment-left{
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.payment-left h2{
+    margin-bottom: 25px;
+}
+
+.payment-item{
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.payment-left h3{
+    margin-top: 20px;
+}
+
+.payment-right{
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.payment-right h2{
+    margin-bottom: 10px;
+}
+
+.payment-right input,
+.payment-right select{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.card-details{
+    display: flex;
+    gap: 10px;
+}
+
+.payment-method{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-method label{
+    font-size: 15px;
+}
+
+.pay-btn{
+    padding: 14px;
+    border: none;
+    background: #0d6efd;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pay-btn:hover{
+    background: #0b5ed7;
+}
