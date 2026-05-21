@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 export const connectDB = async () => {
     try {
-        await mongoose.connect('mongodb//fooduser:foodpass123@food-delivery-db.pypvrec.mongodb.net/?appName=foodorderingsystem');
+        await mongoose.connect(process.env.MONGOURL);
 
         console.log("DB CONNECTED");
     } catch (error) {
